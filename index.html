@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toto Pub | Affordable Luxury Hangout Bacău</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #121212; color: #F5F5DC; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .gold-text { color: #D4AF37; }
+        .gold-bg { background-color: #D4AF37; }
+        .gold-border { border-color: #D4AF37; }
+        .matte-card { background-color: #1A1A1A; border: 1px solid #2A2A2A; }
+        .btn-shadow { box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#121212]/90 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter gold-text">TOTO <span class="text-white">PUB</span></div>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest">
+                <a href="#meniu" class="hover:text-[#D4AF37] transition">Meniu</a>
+                <a href="#vibe" class="hover:text-[#D4AF37] transition">Vibe</a>
+                <a href="#rezervari" class="hover:text-[#D4AF37] transition">Rezervări</a>
+            </div>
+            <a href="#rezervari" class="gold-bg text-black px-5 py-2 rounded-full font-bold text-sm btn-shadow hover:scale-105 transition uppercase">Rezervă Masă</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center text-center px-6">
+        <div class="absolute inset-0 z-0">
+            <!-- Overlay pentru imaginea de fundal -->
+            <div class="absolute inset-0 bg-black/60 z-10"></div>
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1920" alt="Toto Pub Vibe" class="w-full h-full object-cover">
+        </div>
+        
+        <div class="relative z-20 max-w-3xl">
+            <h1 class="text-5xl md:text-7xl mb-4">Unde Bacăul se <span class="gold-text italic">relaxează</span>.</h1>
+            <p class="text-lg md:text-xl mb-8 text-gray-300 font-light">Mâncare 🔥 | Cafea ☕ | Bere rece 🍺 | Prețuri corecte</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#meniu" class="border border-[#D4AF37] px-8 py-4 rounded-full font-bold hover:bg-[#D4AF37] hover:text-black transition">Vezi Meniul</a>
+                <a href="#rezervari" class="gold-bg text-black px-8 py-4 rounded-full font-bold btn-shadow">Rezervă Acum</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Toto? -->
+    <section class="py-20 px-6 max-w-6xl mx-auto grid md:grid-cols-4 gap-8 text-center">
+        <div class="matte-card p-8 rounded-2xl">
+            <div class="text-3xl mb-2 italic gold-text">01</div>
+            <h3 class="font-bold mb-2 uppercase">Mâncare Top</h3>
+            <p class="text-sm text-gray-400">Gust premium, porții cinstite, prețuri accesibile.</p>
+        </div>
+        <div class="matte-card p-8 rounded-2xl border-[#D4AF37]">
+            <div class="text-3xl mb-2 italic gold-text">02</div>
+            <h3 class="font-bold mb-2 uppercase">Cafea Premium</h3>
+            <p class="text-sm text-gray-400">Cea mai apreciată cafea din oraș, prăjită cu grijă.</p>
+        </div>
+        <div class="matte-card p-8 rounded-2xl">
+            <div class="text-3xl mb-2 italic gold-text">03</div>
+            <h3 class="font-bold mb-2 uppercase">Vibe Chill</h3>
+            <p class="text-sm text-gray-400">Locul unde prietenii devin familie.</p>
+        </div>
+        <div class="matte-card p-8 rounded-2xl">
+            <div class="text-3xl mb-2 italic gold-text">04</div>
+            <h3 class="font-bold mb-2 uppercase">Fără Haos</h3>
+            <p class="text-sm text-gray-400">Sistem de rezervări sigur. Masa ta te așteaptă.</p>
+        </div>
+    </section>
+
+    <!-- Meniu Highlights -->
+    <section id="meniu" class="py-20 bg-[#0a0a0a]">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl text-center mb-12">Din <span class="gold-text">Meniul</span> Nostru</h2>
+            
+            <div class="space-y-8">
+                <!-- Item 1 -->
+                <div class="flex justify-between items-end border-b border-white/10 pb-4">
+                    <div>
+                        <h3 class="text-xl font-bold italic">Burgerul Toto Signature</h3>
+                        <p class="text-sm text-gray-500 italic text-sm">Vită Angus, brânză cheddar, sos secret, cartofi prăjiți</p>
+                    </div>
+                    <span class="gold-text font-bold">38 RON</span>
+                </div>
+                <!-- Item 2 -->
+                <div class="flex justify-between items-end border-b border-white/10 pb-4">
+                    <div>
+                        <h3 class="text-xl font-bold italic">Cappuccino Creamy Gold</h3>
+                        <p class="text-sm text-gray-500 italic text-sm">Cea mai bună cafea selecționată din Bacău</p>
+                    </div>
+                    <span class="gold-text font-bold">12 RON</span>
+                </div>
+                <!-- Item 3 -->
+                <div class="flex justify-between items-end border-b border-white/10 pb-4">
+                    <div>
+                        <h3 class="text-xl font-bold italic">Pizza Diavola</h3>
+                        <p class="text-sm text-gray-500 italic text-sm">Aluat artizanal, salam picant italian, mozzarella</p>
+                    </div>
+                    <span class="gold-text font-bold">34 RON</span>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <button class="text-sm uppercase tracking-widest border-b border-[#D4AF37] pb-1 hover:text-[#D4AF37] transition">Descarcă Meniul Complet (PDF)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center italic text-xl md:text-2xl font-light">
+            "Mâncare foarte bună, cafea de top și un vibe pe care nu îl mai găsești în altă parte în Bacău. Recomand cu drag!"
+            <div class="mt-6 text-sm uppercase tracking-widest font-bold gold-text">— Client Fidel Toto Pub</div>
+        </div>
+    </section>
+
+    <!-- Rezervari Form -->
+    <section id="rezervari" class="py-20 bg-[#1A1A1A]">
+        <div class="max-w-xl mx-auto px-6">
+            <div class="text-center mb-10">
+                <h2 class="text-4xl mb-4">Rezervă o <span class="gold-text">Masă</span></h2>
+                <p class="text-gray-400">Fără stres. Fără "nu mai sunt mese". Rezervarea ta e sigură.</p>
+            </div>
+            
+            <form class="space-y-4">
+                <input type="text" placeholder="Nume Complet" class="w-full bg-[#121212] border border-white/10 p-4 rounded-lg focus:outline-none focus:border-[#D4AF37]">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="number" placeholder="Nr. Persoane" class="w-full bg-[#121212] border border-white/10 p-4 rounded-lg focus:outline-none focus:border-[#D4AF37]">
+                    <input type="time" class="w-full bg-[#121212] border border-white/10 p-4 rounded-lg focus:outline-none focus:border-[#D4AF37]">
+                </div>
+                <button type="submit" class="w-full gold-bg text-black font-bold py-4 rounded-lg btn-shadow hover:scale-[1.02] transition">CONFIRMĂ REZERVAREA</button>
+            </form>
+            <p class="text-center text-xs text-gray-500 mt-6 uppercase tracking-widest italic">Lucrăm constant să îmbunătățim servirea pentru tine.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 border-t border-white/10 text-center text-sm text-gray-500">
+        <div class="mb-4 text-white font-bold">TOTO PUB BACĂU</div>
+        <p class="mb-2">Strada Exemplu Nr. 1, Bacău</p>
+        <p class="mb-6">Deschis Zilnic: 08:00 - 23:00</p>
+        <div class="flex justify-center space-x-6">
+            <a href="#" class="hover:text-white transition">Instagram</a>
+            <a href="#" class="hover:text-white transition">Facebook</a>
+        </div>
+    </footer>
+
+</body>
+</html>
